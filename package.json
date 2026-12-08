@@ -1,15 +1,15 @@
 {
   "name": "annalytic",
   "version": "1.0.0",
-  "description": "annalytic",
+  "description": "Content and styles for annalytic.com and azaleamollis.github.io. All rights reserved.",
   "main": "index.js",
   "scripts": {
     "serve": "eleventy --serve",
     "build": "eleventy"
   },
   "keywords": [],
-  "author": "azaleamollis",
-  "license": "ISC",
+  "author": "Anna Monus",
+  "license": "UNLICENSED",
   "dependencies": {
     "@11ty/eleventy": "^1.0.2",
     "@11ty/eleventy-plugin-rss": "^1.2.0",
