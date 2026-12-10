@@ -235,6 +235,19 @@ header {
     color: var(--theme-color-accent);
     text-decoration: none;
 }
+/* Excerpts */
+.excerpt-container a {
+    text-decoration: underline;
+}
+.excerpt-container a:hover {
+    text-decoration: none;
+}
+/* Notes */
+.pub-note {
+    font-style: italic;
+    color: var(--text-color-secondary);
+}
+
 /* Posts */
 .post-list {
     list-style-type: none;

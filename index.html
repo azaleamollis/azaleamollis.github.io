@@ -40,9 +40,11 @@
             <h2 class="post-title"><a class="post-title-link" href="/network-packet-analysis-part2.html">Network packet analysis – Part II: Practice</a></h2>
             <h3 class="post-subtitle">Capturing network traffic with Wireshark (with examples of HTTP, QUIC, TCP, TLS, and other packet captures)</h3>
             <p class="post-date">Published on Sep 20, 2022&nbsp;(Last updated on Sep 26, 2022)</p>
-            <p><a href="https://www.wireshark.org/">Wireshark</a> is a cross-platform network capture and analysis tool that gives you insight into your network traffic, including a detailed breakdown of each data packet. It can be used for improving network and application performance, detecting security threats, troubleshooting networking issues, and more.</p>
+            <div class="excerpt-container">
+    <p><a href="https://www.wireshark.org/">Wireshark</a> is a cross-platform network capture and analysis tool that gives you insight into your network traffic, including a detailed breakdown of each data packet. It can be used for improving network and application performance, detecting security threats, troubleshooting networking issues, and more.</p>
 
-<p>Unlike other network analysis tools, such as <a href="https://www.tcpdump.org/">tcpdump</a>, Wireshark has a graphical user interface that allows you to inspect network packets visually, without the use of a command line interface. This post looks into how packet capturing with Wireshark works in practice.</p>
+    <p>Unlike other network analysis tools, such as <a href="https://www.tcpdump.org/">tcpdump</a>, Wireshark has a graphical user interface that allows you to inspect network packets visually, without the use of a command line interface. This post looks into how packet capturing with Wireshark works in practice.</p>
+</div>
 
             <p><a class="read-more-link" href="/network-packet-analysis-part2.html">Read more &raquo;</a></p>
         </li>
@@ -51,11 +53,13 @@
             <h2 class="post-title"><a class="post-title-link" href="/network-packet-analysis-part1.html">Network packet analysis – Part I: Theory</a></h2>
             <h3 class="post-subtitle">A brief intro to TCP/IP layers, protocols, packets, and internet communication overall</h3>
             <p class="post-date">Published on Sep 01, 2022&nbsp;(Last updated on Sep 17, 2022)</p>
-            <p>Network packet analysis can help you understand the performance and security implications of a network or application. Packets are important because the internet is a packet-switched network &mdash; as opposed to circuit-switched networks such as voice telephone networks (see a comparison table of <a href="https://www.geeksforgeeks.org/difference-between-circuit-switching-and-packet-switching/">packet vs circuit switching</a> by GeeksforGeeks).</p> 
+            <div class="excerpt-container">
+    <p>Network packet analysis can help you understand the performance and security implications of a network or application. Packets are important because the internet is a packet-switched network &mdash; as opposed to circuit-switched networks such as voice telephone networks (see a comparison table of <a href="https://www.geeksforgeeks.org/difference-between-circuit-switching-and-packet-switching/">packet vs circuit switching</a> by GeeksforGeeks).</p> 
 
-<p>Information sent over the web is split into small data units (packets) where each packet includes all the information necessary for identification and routing, such as source and destination addresses and protocol identifiers.</p>
+    <p>Information sent over the web is split into small data units (packets) where each packet includes all the information necessary for identification and routing, such as source and destination addresses and protocol identifiers.</p>
 
-<p>Thus, the internet is inherently a connectionless network, which means that:</p>
+    <p>Thus, the internet is inherently a connectionless network, which means that:</p>
+</div>
 
             <p><a class="read-more-link" href="/network-packet-analysis-part1.html">Read more &raquo;</a></p>
         </li>
@@ -64,11 +68,13 @@
             <h2 class="post-title"><a class="post-title-link" href="/rfc-collection-http3-quic.html">The most important RFCs to understand HTTP/3 and QUIC</a></h2>
             <h3 class="post-subtitle">A non-comprehensive collection of specifications related to HTTP and the underlying security and transport-layer protocols</h3>
             <p class="post-date">Published on Aug 24, 2022&nbsp;(Last updated on Sep 01, 2022)</p>
-            <p>The <a href="https://www.rfc-editor.org/">RFC (Request for Comments) Series</a> is a numbered collection of technical specifications that standardize many of the procedures and protocols used in internet-based systems, including the communication protocols of the Internet Protocol Suite, e.g. HTTP, QUIC, UDP, TCP, and others.</p>
+            <div class="excerpt-container">
+    <p>The <a href="https://www.rfc-editor.org/">RFC (Request for Comments) Series</a> is a numbered collection of technical specifications that standardize many of the procedures and protocols used in internet-based systems, including the communication protocols of the Internet Protocol Suite, e.g. HTTP, QUIC, UDP, TCP, and others.</p>
 
-<p>While the RFC Series is <a href="https://www.rfc-editor.org/search/rfc_search_detail.php">available for anyone to peruse</a>, and each RFC has its own number, it's not always easy to find all the RFCs related to a particular subject.</p>
+    <p>While the RFC Series is <a href="https://www.rfc-editor.org/search/rfc_search_detail.php">available for anyone to peruse</a>, and each RFC has its own number, it's not always easy to find all the RFCs related to a particular subject.</p>
 
-<p>The catalog below includes the most important RFCs related to the recently published HTTP/3 and QUIC protocols, the previous versions of HTTP, and the underlying transport-layer and security protocols (QUIC, UDP, and TCP for transport and TLS for security).</p>
+    <p>The catalog below includes the most important RFCs related to the recently published HTTP/3 and QUIC protocols, the previous versions of HTTP, and the underlying transport-layer and security protocols (QUIC, UDP, and TCP for transport and TLS for security).</p>
+</div>
 
             <p><a class="read-more-link" href="/rfc-collection-http3-quic.html">Read more &raquo;</a></p>
         </li>
@@ -77,10 +83,12 @@
             <h2 class="post-title"><a class="post-title-link" href="/css-subgrid-vs-nested-grid.html">CSS subgrid vs nested grid — are they the same?</a></h2>
             <h3 class="post-subtitle">A look into what is the CSS subgrid and how it differs from a nested grid</h3>
             <p class="post-date">Published on Sep 21, 2020&nbsp;(Last updated on Sep 30, 2020)</p>
-            <p>The <a href="https://caniuse.com/css-subgrid" target="_blank">CSS subgrid</a> is a new feature coming to browsers. It's already supported by Firefox, but the Chromium team is also <a href="https://blog.chromium.org/2020/06/improving-chromiums-browser.html" target="_blank">working on the implementation</a>. The CSS subgrid allows grid items to be included in the grid layout by adopting the grid tracks and grid lines for the area they're spanning over.</p>
-<p>Obviously, the subgrid only makes sense if the grid item spreads across more than one grid cells (you can achieve that by either using the <code>grid-column</code> and <code>grid-row</code> properties or creating named grid areas).</p> 
-<p>By default, the children of grid items are not part of the grid layout. Without the subgrid feature, you need to create a nested grid and recalculate the grid tracks if you want to replicate the grid layout for the nested grid.</p>
-<p>However, a nested grid and a subgrid are not the same thing.</p>
+            <div class="excerpt-container">
+	<p>The <a href="https://caniuse.com/css-subgrid" target="_blank">CSS subgrid</a> is a new feature coming to browsers. It's already supported by Firefox, but the Chromium team is also <a href="https://blog.chromium.org/2020/06/improving-chromiums-browser.html" target="_blank">working on the implementation</a>. The CSS subgrid allows grid items to be included in the grid layout by adopting the grid tracks and grid lines for the area they're spanning over.</p>
+	<p>Obviously, the subgrid only makes sense if the grid item spreads across more than one grid cells (you can achieve that by either using the <code>grid-column</code> and <code>grid-row</code> properties or creating named grid areas).</p> 
+	<p>By default, the children of grid items are not part of the grid layout. Without the subgrid feature, you need to create a nested grid and recalculate the grid tracks if you want to replicate the grid layout for the nested grid.</p>
+	<p>However, a nested grid and a subgrid are not the same thing.</p>
+</div>
 
             <p><a class="read-more-link" href="/css-subgrid-vs-nested-grid.html">Read more &raquo;</a></p>
         </li>
@@ -89,7 +97,9 @@
             <h2 class="post-title"><a class="post-title-link" href="/kubernetes-on-premise-strategy.html">When is it worth deploying Kubernetes on-premises?</a></h2>
             <h3 class="post-subtitle">A brief look into the use cases of the Container-as-a-Service architecture</h3>
             <p class="post-date">Published on Aug 16, 2019</p>
-            <p>Kubernetes is a container orchestration platform that makes it possible to deploy applications to a cluster of computers. Although Kubernetes is frequently used in the cloud, it also works well in enterprise environments. There are a couple of scenarios when deploying Kubernetes on-premises is a reasonable choice as opposed to relying on cloud platforms.</p>
+            <div class="excerpt-container">
+    <p>Kubernetes is a container orchestration platform that makes it possible to deploy applications to a cluster of computers. Although Kubernetes is frequently used in the cloud, it also works well in enterprise environments. There are a couple of scenarios when deploying Kubernetes on-premises is a reasonable choice as opposed to relying on cloud platforms.</p>
+</div>
 
             <p><a class="read-more-link" href="/kubernetes-on-premise-strategy.html">Read more &raquo;</a></p>
         </li>
@@ -98,8 +108,11 @@
             <h2 class="post-title"><a class="post-title-link" href="/link-accessibility-colors-not-enough.html">Link accessibility – Colors are not enough</a></h2>
             <h3 class="post-subtitle">How to make hyperlinks accessible for everyone</h3>
             <p class="post-date">Published on Oct 06, 2017&nbsp;(Last updated on Oct 23, 2019)</p>
-            <p>Link accessibility is one of the most important aspects of usability. However, designers often don't understand what it takes to make links accessible. Most frequently, they only distinguish links by color, which makes it hard for users with visual disabilities to spot them in text blocks &mdash; even if high color contrast is used.</p> 
-<p>As a rule of thumb, accessible links shouldn't rely solely on colors. Partly because users with low vision, color deficiency, and other visual impairments can't always recognize this kind of link, but also because it's easier for regular users to skim through the content if links are better emphasized.</p>
+            <div class="excerpt-container">
+    <p class="pub-note">This post was <a href="https://www.freecodecamp.org/news/link-accessibility-colors-are-not-enough/" target="_blank">republished on FreeCodeCamp News</a>, with some light edits.</p>
+    <p>Link accessibility is one of the most important aspects of usability. However, designers often don't understand what it takes to make links accessible. Most frequently, they only distinguish links by color, which makes it hard for users with visual disabilities to spot them in text blocks &mdash; even if high color contrast is used.</p> 
+    <p>As a rule of thumb, accessible links shouldn't rely solely on colors. Partly because users with low vision, color deficiency, and other visual impairments can't always recognize this kind of link, but also because it's easier for regular users to skim through the content if links are better emphasized.</p>
+</div>
 
             <p><a class="read-more-link" href="/link-accessibility-colors-not-enough.html">Read more &raquo;</a></p>
         </li>
@@ -108,9 +121,13 @@
             <h2 class="post-title"><a class="post-title-link" href="/documentation-part-of-accessibility.html">Software documentation is part of accessibility</a></h2>
             <h3 class="post-subtitle">How to create accessible technical documentation</h3>
             <p class="post-date">Published on Sep 06, 2017&nbsp;(Last updated on Oct 23, 2019)</p>
-            <p>We mostly discuss accessibility as a way to enable people with disabilities to use a website or application. However, the accessibility needs of users who don't have any disabilities but experience other kinds of hardships are less widely discussed.<p>
+            <div class="excerpt-container">
+    <p class="pub-note">This post was <a href="https://www.freecodecamp.org/news/documentation-is-part-of-accessibility-439d7750267d/" target="_blank">republished on FreeCodeCamp News</a>, with some light edits.</p>
 
-<p>The lack of knowledge on a given subject is such a hardship. Providing technical documentation that addresses this problem is also an essential part of accessibility, especially in the case of open-source development. Here, users don't only act as end-users but also might want to contribute to the code as developers.</p>
+    <p>We mostly discuss accessibility as a way to enable people with disabilities to use a website or application. However, the accessibility needs of users who don't have any disabilities but experience other kinds of hardships are less widely discussed.<p>
+
+    <p>The lack of knowledge on a given subject is such a hardship. Providing technical documentation that addresses this problem is also an essential part of accessibility, especially in the case of open-source development. Here, users don't only act as end-users but also might want to contribute to the code as developers.</p>
+</div>
 
             <p><a class="read-more-link" href="/documentation-part-of-accessibility.html">Read more &raquo;</a></p>
         </li>
