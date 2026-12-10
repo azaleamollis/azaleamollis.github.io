@@ -328,6 +328,11 @@ header {
 .article-meta > li {
     padding-left: 5px;
 }
+/* Notes */
+.pub-note {
+    font-style: italic;
+    color: var(--text-color-secondary);
+}
 /* Contact form */
 .contact-info,
 .go-to-home-info {
