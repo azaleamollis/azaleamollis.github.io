@@ -12,7 +12,26 @@ layout: "base"
 <div class="post-container single-post">
     {% if ftimg %}
     <figure><img class="img-fluid" src="{{ url }}/assets/img/posts/_featured/{{ ftimg }}" alt="{{ title }}" width="1200" height="630"></figure>
-    {% endif %} 
+    {% endif %}
 
-    {{ content }}
+    <!-- Open by default: <details class="toc-wrapper" open> -->
+    <details class="toc-wrapper" open>
+      <summary>Table of Contents</summary>
+      <nav id="toc" aria-label="Table of contents"></nav>
+    </details>
+
+    <div class="post-content">
+      {{ content }}
+    </div>
 </div>
+
+<script src="/assets/js/toc.js"></script>
+<script>
+  buildTOC({ container: '.post-content', target: '#toc', title: '' });
+  
+  var firstH2 = document.querySelector('.post-content h2');
+  var wrapper = document.querySelector('.toc-wrapper');
+  if (firstH2 && wrapper) {
+    firstH2.parentNode.insertBefore(wrapper, firstH2);
+  }
+</script>
