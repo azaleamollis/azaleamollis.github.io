@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Link accessibility – Colors are not enough | Anna Monus Technical Writer</title>
+    <title>Link accessibility – Colors are not enough | Anna Monus | Technical Writer</title>
     
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:domain" content="annalytic.com">
@@ -26,6 +26,7 @@
     <link rel='icon' href="/assets/img/site-elements/favicon.ico" type='image/x-icon'>
     <link rel="stylesheet" href="/assets/css/style.min.css">
     
+        <link href="/assets/css/toc.css" rel="stylesheet">
         <link href="/assets/css/vendor/prismjs/prism-material-dark.min.css" rel="stylesheet">
         <link href="/assets/css/vendor/simple-lightbox/simple-lightbox.min.css" rel="stylesheet">
     
@@ -38,7 +39,7 @@
         <header>
     <div class="site-id">
         <h1 class="site-title"><a href="/">Anna Monus</a></h1>
-        <h2 class="site-subtitle">on technical writing, documentation, and the web industry</h2>
+        <h2 class="site-subtitle">On technical writing, accessibility, and the web industry</h2>
     </div>
     <nav class="top-menu">
         <ul class="top-menu-list">
@@ -61,9 +62,16 @@
 </p>
 
 <div class="post-container single-post">
-     
+    
 
-    <div class="excerpt-container">
+    <!-- Open by default: <details class="toc-wrapper" open> -->
+    <details class="toc-wrapper" open>
+      <summary>Table of Contents</summary>
+      <nav id="toc" aria-label="Table of contents"></nav>
+    </details>
+
+    <div class="post-content">
+      <div class="excerpt-container">
     <p class="pub-note">This post was <a href="https://www.freecodecamp.org/news/link-accessibility-colors-are-not-enough/" target="_blank">republished on FreeCodeCamp News</a>, with some light edits.</p>
     <p>Link accessibility is one of the most important aspects of usability. However, designers often don't understand what it takes to make links accessible. Most frequently, they only distinguish links by color, which makes it hard for users with visual disabilities to spot them in text blocks &mdash; even if high color contrast is used.</p> 
     <p>As a rule of thumb, accessible links shouldn't rely solely on colors. Partly because users with low vision, color deficiency, and other visual impairments can't always recognize this kind of link, but also because it's easier for regular users to skim through the content if links are better emphasized.</p>
@@ -129,7 +137,19 @@
 <p>However, there's an important thing you should keep in mind by all means. <strong>Don't remove the dotted outline that browsers use for the <code>:focus</code> state</strong>. Keyboard (tab) navigation will be useless if the focused element is not visible on the screen. If you remove the dotted outline, keyboard users will literally lose focus. If you're annoyed by the default outline style <a href="https://a11yproject.com/posts/never-remove-css-outlines/" target="_blank">make it less obtrusive with extra styling</a>, but don't remove it.</p>
 <h2>Read more</h2>
 <p>On this blog, I cover accessibility-related topics that are less widely discussed. If you want to read more, check out my article about why <a href="https://www.annalytic.com/documentation-part-of-accessibility.html" target="_blank">software documentation is part of accessibility</a>, too.</p>
+    </div>
 </div>
+
+<script src="/assets/js/toc.js"></script>
+<script>
+  buildTOC({ container: '.post-content', target: '#toc', title: '' });
+  
+  var firstH2 = document.querySelector('.post-content h2');
+  var wrapper = document.querySelector('.toc-wrapper');
+  if (firstH2 && wrapper) {
+    firstH2.parentNode.insertBefore(wrapper, firstH2);
+  }
+</script>
             </article>
         </div>
 

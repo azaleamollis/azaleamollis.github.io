@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CSS subgrid vs nested grid — are they the same? | Anna Monus Technical Writer</title>
+    <title>CSS subgrid vs nested grid — are they the same? | Anna Monus | Technical Writer</title>
     
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:domain" content="annalytic.com">
@@ -26,6 +26,7 @@
     <link rel='icon' href="/assets/img/site-elements/favicon.ico" type='image/x-icon'>
     <link rel="stylesheet" href="/assets/css/style.min.css">
     
+        <link href="/assets/css/toc.css" rel="stylesheet">
         <link href="/assets/css/vendor/prismjs/prism-material-dark.min.css" rel="stylesheet">
         <link href="/assets/css/vendor/simple-lightbox/simple-lightbox.min.css" rel="stylesheet">
     
@@ -38,7 +39,7 @@
         <header>
     <div class="site-id">
         <h1 class="site-title"><a href="/">Anna Monus</a></h1>
-        <h2 class="site-subtitle">on technical writing, documentation, and the web industry</h2>
+        <h2 class="site-subtitle">On technical writing, accessibility, and the web industry</h2>
     </div>
     <nav class="top-menu">
         <ul class="top-menu-list">
@@ -61,9 +62,16 @@
 </p>
 
 <div class="post-container single-post">
-     
+    
 
-    <div class="excerpt-container">
+    <!-- Open by default: <details class="toc-wrapper" open> -->
+    <details class="toc-wrapper" open>
+      <summary>Table of Contents</summary>
+      <nav id="toc" aria-label="Table of contents"></nav>
+    </details>
+
+    <div class="post-content">
+      <div class="excerpt-container">
 	<p>The <a href="https://caniuse.com/css-subgrid" target="_blank">CSS subgrid</a> is a new feature coming to browsers. It's already supported by Firefox, but the Chromium team is also <a href="https://blog.chromium.org/2020/06/improving-chromiums-browser.html" target="_blank">working on the implementation</a>. The CSS subgrid allows grid items to be included in the grid layout by adopting the grid tracks and grid lines for the area they're spanning over.</p>
 	<p>Obviously, the subgrid only makes sense if the grid item spreads across more than one grid cells (you can achieve that by either using the <code>grid-column</code> and <code>grid-row</code> properties or creating named grid areas).</p> 
 	<p>By default, the children of grid items are not part of the grid layout. Without the subgrid feature, you need to create a nested grid and recalculate the grid tracks if you want to replicate the grid layout for the nested grid.</p>
@@ -87,7 +95,19 @@
 <h2>Read more</h2>
 <p>This post is the recap of my longer article about <a href="https://webdesign.tutsplus.com/articles/css-subgrid-features-syntax-and-the-problem-itll-solve--cms-33038" target="_blank">CSS subgrid</a> published on TutsPlus Web Design where I analyze the question in detail (the two screenshots above are from this piece as well). I also show how to simulate a subgrid without having access to the <code>subgrid</code> value (even though this simulation is not perfect, as we still have two independent grids).</p>
 
+    </div>
 </div>
+
+<script src="/assets/js/toc.js"></script>
+<script>
+  buildTOC({ container: '.post-content', target: '#toc', title: '' });
+  
+  var firstH2 = document.querySelector('.post-content h2');
+  var wrapper = document.querySelector('.toc-wrapper');
+  if (firstH2 && wrapper) {
+    firstH2.parentNode.insertBefore(wrapper, firstH2);
+  }
+</script>
             </article>
         </div>
 

@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Software documentation is part of accessibility | Anna Monus Technical Writer</title>
+    <title>Software documentation is part of accessibility | Anna Monus | Technical Writer</title>
     
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:domain" content="annalytic.com">
@@ -26,6 +26,7 @@
     <link rel='icon' href="/assets/img/site-elements/favicon.ico" type='image/x-icon'>
     <link rel="stylesheet" href="/assets/css/style.min.css">
     
+        <link href="/assets/css/toc.css" rel="stylesheet">
         <link href="/assets/css/vendor/prismjs/prism-material-dark.min.css" rel="stylesheet">
         <link href="/assets/css/vendor/simple-lightbox/simple-lightbox.min.css" rel="stylesheet">
     
@@ -38,7 +39,7 @@
         <header>
     <div class="site-id">
         <h1 class="site-title"><a href="/">Anna Monus</a></h1>
-        <h2 class="site-subtitle">on technical writing, documentation, and the web industry</h2>
+        <h2 class="site-subtitle">On technical writing, accessibility, and the web industry</h2>
     </div>
     <nav class="top-menu">
         <ul class="top-menu-list">
@@ -61,9 +62,16 @@
 </p>
 
 <div class="post-container single-post">
-     
+    
 
-    <div class="excerpt-container">
+    <!-- Open by default: <details class="toc-wrapper" open> -->
+    <details class="toc-wrapper" open>
+      <summary>Table of Contents</summary>
+      <nav id="toc" aria-label="Table of contents"></nav>
+    </details>
+
+    <div class="post-content">
+      <div class="excerpt-container">
     <p class="pub-note">This post was <a href="https://www.freecodecamp.org/news/documentation-is-part-of-accessibility-439d7750267d/" target="_blank">republished on FreeCodeCamp News</a>, with some light edits.</p>
 
     <p>We mostly discuss accessibility as a way to enable people with disabilities to use a website or application. However, the accessibility needs of users who don't have any disabilities but experience other kinds of hardships are less widely discussed.<p>
@@ -136,7 +144,19 @@
 
 <p>However, documentation accessibility is still an important part of accessibility. First, because users with disabilities shouldn't be excluded from adopting new technologies, but also because it greatly impacts how many people are willing to go the extra mile to pick up a new tool.</p>
     
+    </div>
 </div>
+
+<script src="/assets/js/toc.js"></script>
+<script>
+  buildTOC({ container: '.post-content', target: '#toc', title: '' });
+  
+  var firstH2 = document.querySelector('.post-content h2');
+  var wrapper = document.querySelector('.toc-wrapper');
+  if (firstH2 && wrapper) {
+    firstH2.parentNode.insertBefore(wrapper, firstH2);
+  }
+</script>
             </article>
         </div>
 

@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Network packet analysis – Part I: Theory | Anna Monus Technical Writer</title>
+    <title>Network packet analysis – Part I: Theory | Anna Monus | Technical Writer</title>
     
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:domain" content="annalytic.com">
@@ -26,6 +26,7 @@
     <link rel='icon' href="/assets/img/site-elements/favicon.ico" type='image/x-icon'>
     <link rel="stylesheet" href="/assets/css/style.min.css">
     
+        <link href="/assets/css/toc.css" rel="stylesheet">
         <link href="/assets/css/vendor/prismjs/prism-material-dark.min.css" rel="stylesheet">
         <link href="/assets/css/vendor/simple-lightbox/simple-lightbox.min.css" rel="stylesheet">
     
@@ -38,7 +39,7 @@
         <header>
     <div class="site-id">
         <h1 class="site-title"><a href="/">Anna Monus</a></h1>
-        <h2 class="site-subtitle">on technical writing, documentation, and the web industry</h2>
+        <h2 class="site-subtitle">On technical writing, accessibility, and the web industry</h2>
     </div>
     <nav class="top-menu">
         <ul class="top-menu-list">
@@ -61,9 +62,16 @@
 </p>
 
 <div class="post-container single-post">
-     
+    
 
-    <div class="excerpt-container">
+    <!-- Open by default: <details class="toc-wrapper" open> -->
+    <details class="toc-wrapper" open>
+      <summary>Table of Contents</summary>
+      <nav id="toc" aria-label="Table of contents"></nav>
+    </details>
+
+    <div class="post-content">
+      <div class="excerpt-container">
     <p>Network packet analysis can help you understand the performance and security implications of a network or application. Packets are important because the internet is a packet-switched network &mdash; as opposed to circuit-switched networks such as voice telephone networks (see a comparison table of <a href="https://www.geeksforgeeks.org/difference-between-circuit-switching-and-packet-switching/">packet vs circuit switching</a> by GeeksforGeeks).</p> 
 
     <p>Information sent over the web is split into small data units (packets) where each packet includes all the information necessary for identification and routing, such as source and destination addresses and protocol identifiers.</p>
@@ -146,7 +154,19 @@
     <li><a href="/network-packet-analysis-part2.html">Network packet analysis – Part II: Practice</a> &ndash; Capturing network traffic with Wireshark (with examples of HTTP, QUIC, TCP, UDP, and other packet captures)</li>
     <li><a href="/rfc-collection-http3-quic.html">The most important RFCs to understand HTTP/3 and QUIC</a> &ndash; A non-comprehensive collection of specifications related to HTTP and the underlying security and transport-layer protocols</li>
 </ul>
+    </div>
 </div>
+
+<script src="/assets/js/toc.js"></script>
+<script>
+  buildTOC({ container: '.post-content', target: '#toc', title: '' });
+  
+  var firstH2 = document.querySelector('.post-content h2');
+  var wrapper = document.querySelector('.toc-wrapper');
+  if (firstH2 && wrapper) {
+    firstH2.parentNode.insertBefore(wrapper, firstH2);
+  }
+</script>
             </article>
         </div>
 

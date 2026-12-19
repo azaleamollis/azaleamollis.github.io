@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The most important RFCs to understand HTTP/3 and QUIC | Anna Monus Technical Writer</title>
+    <title>The most important RFCs to understand HTTP/3 and QUIC | Anna Monus | Technical Writer</title>
     
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:domain" content="annalytic.com">
@@ -26,6 +26,7 @@
     <link rel='icon' href="/assets/img/site-elements/favicon.ico" type='image/x-icon'>
     <link rel="stylesheet" href="/assets/css/style.min.css">
     
+        <link href="/assets/css/toc.css" rel="stylesheet">
         <link href="/assets/css/vendor/prismjs/prism-material-dark.min.css" rel="stylesheet">
         <link href="/assets/css/vendor/simple-lightbox/simple-lightbox.min.css" rel="stylesheet">
     
@@ -38,7 +39,7 @@
         <header>
     <div class="site-id">
         <h1 class="site-title"><a href="/">Anna Monus</a></h1>
-        <h2 class="site-subtitle">on technical writing, documentation, and the web industry</h2>
+        <h2 class="site-subtitle">On technical writing, accessibility, and the web industry</h2>
     </div>
     <nav class="top-menu">
         <ul class="top-menu-list">
@@ -63,9 +64,16 @@
 <div class="post-container single-post">
     
     <figure><img class="img-fluid" src="/assets/img/posts/_featured/ft-rfc.jpg" alt="The most important RFCs to understand HTTP/3 and QUIC" width="1200" height="630"></figure>
-     
+    
 
-    <div class="excerpt-container">
+    <!-- Open by default: <details class="toc-wrapper" open> -->
+    <details class="toc-wrapper" open>
+      <summary>Table of Contents</summary>
+      <nav id="toc" aria-label="Table of contents"></nav>
+    </details>
+
+    <div class="post-content">
+      <div class="excerpt-container">
     <p>The <a href="https://www.rfc-editor.org/">RFC (Request for Comments) Series</a> is a numbered collection of technical specifications that standardize many of the procedures and protocols used in internet-based systems, including the communication protocols of the Internet Protocol Suite, e.g. HTTP, QUIC, UDP, TCP, and others.</p>
 
     <p>While the RFC Series is <a href="https://www.rfc-editor.org/search/rfc_search_detail.php">available for anyone to peruse</a>, and each RFC has its own number, it's not always easy to find all the RFCs related to a particular subject.</p>
@@ -142,7 +150,19 @@
     <li><a href="https://www.rfc-editor.org/info/rfc9280">RFC 9280</a> &ndash; RFC Editor Model (Version 3)</li>
 </ul>
 <p><small>**BCP = <a href="https://www.ietf.org/rfc/bcp-index.txt">Best Current Practice Series</a></small></p>
+    </div>
 </div>
+
+<script src="/assets/js/toc.js"></script>
+<script>
+  buildTOC({ container: '.post-content', target: '#toc', title: '' });
+  
+  var firstH2 = document.querySelector('.post-content h2');
+  var wrapper = document.querySelector('.toc-wrapper');
+  if (firstH2 && wrapper) {
+    firstH2.parentNode.insertBefore(wrapper, firstH2);
+  }
+</script>
             </article>
         </div>
 
